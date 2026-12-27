@@ -4,7 +4,7 @@ In this post, you'll gonna learn **‘How to calculate the sqrt of a number with
 # SQRT WITH CMD – ALGORIGHTM LOGIC
 If a number is a perfect square (E.g: 4,16,25 …) and then if we subtract odd numbers series elements (E.g: 1,3,5,7 …) then at last – we get a perfect ‘‘. Otherwise, the number is not a perfect square and it needs to be calculated only by **long division**.
 
-![SQRT Demo](https://i2.wp.com/www.thebateam.org/wp-content/uploads/2020/02/SQRT-Demo.gif?w=600&ssl=1)
+*[Archived image (SQRT Demo) formerly on retired thebateam.org - batch-man.com is the next generation of the TheBATeam project]*
 
 I’m using a **loop to calculate the sqrt of perfect squares**, and I’m using **VBS** (instead of defining long division, which would have been difficult) to fulfill my requirement. I think this is the smartest thing to do here in this project.
 # THE CODE – CALCULATE SQRT OF A NUMBER IN BATCH?
@@ -55,4 +55,4 @@ goto top
 
 rem #kvc 
 ```
-[Read Complete Article](https://www.thebateam.org/2020/02/sqrt-with-cmd/)
+[Read Complete Article](https://batch-man.com) *(Note: thebateam.org is retired; batch-man.com is the next generation of the TheBATeam project and is actively managed)*
